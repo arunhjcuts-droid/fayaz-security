@@ -1,0 +1,9 @@
+com\example\security\service\MyUserDetailsService.class
+com\example\security\repository\BookRepository.class
+com\example\security\repository\UserRepository.class
+com\example\security\controller\BookController.class
+com\example\security\entity\MyUser.class
+com\example\security\SecurityApplication.class
+com\example\security\service\BookService.class
+com\example\security\security\BookConfig.class
+com\example\security\entity\Book.class
